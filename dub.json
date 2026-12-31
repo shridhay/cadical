@@ -7,6 +7,5 @@
 	"name": "cadical",
     "sourceFiles": ["source/cadical.c"],
     "dflags": ["-P=-I$PACKAGE_DIR/source"],
-    "lflags": ["$PACKAGE_DIR/build/libcadical.a", "-lc++"]
-    
+    "lflags": ["$PACKAGE_DIR/build/libcadical.a", "-lc++"]   
 }
